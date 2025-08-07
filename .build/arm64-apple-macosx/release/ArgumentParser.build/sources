@@ -1,0 +1,49 @@
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Completions/BashCompletionsGenerator.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Completions/CompletionsGenerator.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Completions/FishCompletionsGenerator.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Completions/ZshCompletionsGenerator.swift
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/Argument.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/ArgumentDiscussion.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/ArgumentHelp.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/ArgumentVisibility.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/CompletionKind.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/Errors.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/Flag.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/NameSpecification.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/Option.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/OptionGroup.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/AsyncParsableCommand.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/CommandConfiguration.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/CommandGroup.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/EnumerableFlag.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/ExpressibleByArgument.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/ParsableArguments.swift'
+'/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/ParsableCommand.swift'
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/ArgumentDecoder.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/ArgumentDefinition.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/ArgumentSet.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/CommandParser.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/InputKey.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/InputOrigin.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/Name.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/Parsed.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/ParsedValues.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/ParserError.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/SplitArguments.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Usage/DumpHelpGenerator.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Usage/HelpCommand.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Usage/HelpGenerator.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Usage/MessageInfo.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Usage/UsageGenerator.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/CollectionExtensions.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/Mutex.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/Platform.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/SequenceExtensions.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/StringExtensions.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/SwiftExtensions.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/Tree.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Validators/CodingKeyValidator.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Validators/NonsenseFlagsValidator.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Validators/ParsableArgumentsValidation.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Validators/PositionalArgumentsValidator.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParser/Validators/UniqueNamesValidator.swift

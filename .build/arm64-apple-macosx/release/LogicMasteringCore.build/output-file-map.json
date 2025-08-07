@@ -1,0 +1,52 @@
+{
+  "": {
+    "dependencies": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/LogicMasteringCore.d",
+    "object": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/LogicMasteringCore.o",
+    "swift-dependencies": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/master.swiftdeps"
+  },
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Audio/AudioAnalyzer.swift": {
+    "object": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/AudioAnalyzer.swift.o",
+    "swiftmodule": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/AudioAnalyzer~partial.swiftmodule",
+    "swift-dependencies": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/AudioAnalyzer.swiftdeps"
+  },
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Audio/VolumeAnalyzer.swift": {
+    "object": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/VolumeAnalyzer.swift.o",
+    "swiftmodule": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/VolumeAnalyzer~partial.swiftmodule",
+    "swift-dependencies": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/VolumeAnalyzer.swiftdeps"
+  },
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/DSP/MasteringEngine.swift": {
+    "object": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/MasteringEngine.swift.o",
+    "swiftmodule": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/MasteringEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/MasteringEngine.swiftdeps"
+  },
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Integration/LogicProController.swift": {
+    "object": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/LogicProController.swift.o",
+    "swiftmodule": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/LogicProController~partial.swiftmodule",
+    "swift-dependencies": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/LogicProController.swiftdeps"
+  },
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Integration/PluginAnalyzer.swift": {
+    "object": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/PluginAnalyzer.swift.o",
+    "swiftmodule": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/PluginAnalyzer~partial.swiftmodule",
+    "swift-dependencies": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/PluginAnalyzer.swiftdeps"
+  },
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Integration/PluginController.swift": {
+    "object": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/PluginController.swift.o",
+    "swiftmodule": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/PluginController~partial.swiftmodule",
+    "swift-dependencies": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/PluginController.swiftdeps"
+  },
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Models/IntelligentMixer.swift": {
+    "object": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/IntelligentMixer.swift.o",
+    "swiftmodule": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/IntelligentMixer~partial.swiftmodule",
+    "swift-dependencies": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/IntelligentMixer.swiftdeps"
+  },
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Models/MasteringSession.swift": {
+    "object": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/MasteringSession.swift.o",
+    "swiftmodule": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/MasteringSession~partial.swiftmodule",
+    "swift-dependencies": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/MasteringSession.swiftdeps"
+  },
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Presets/PresetManager.swift": {
+    "object": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/PresetManager.swift.o",
+    "swiftmodule": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/PresetManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/PresetManager.swiftdeps"
+  }
+}

@@ -1,0 +1,4 @@
+module LogicMasteringToolPackageTests {
+    header "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringToolPackageTests.build/LogicMasteringToolPackageTests-Swift.h"
+    requires objc
+}

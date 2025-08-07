@@ -1,0 +1,8 @@
+version: "Apple Swift version 6.1.2 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)"
+options: "f5349f68b9424c390411633a0d652df7784fdbfdcbb225fa3162e77aedf59067"
+build_start_time: [1754526069, 206822000]
+build_end_time: [1754526070, 584927000]
+inputs:
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringTool/App.swift": [1754524987, 467637114]
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringTool/ContentView.swift": [1754524439, 283119671]
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringTool/MasteringViewModel.swift": [1754525895, 722248357]

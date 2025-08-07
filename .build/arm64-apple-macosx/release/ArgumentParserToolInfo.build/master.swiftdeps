@@ -1,0 +1,7 @@
+version: "Apple Swift version 6.1.2 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)"
+options: "a0bc02f6388658ecdb5f59e3348a17812c3f6c2d6d11161341cef05eb9e6c117"
+build_start_time: [1754526061, 85682000]
+build_end_time: [1754526061, 951262000]
+inputs:
+  ? "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/checkouts/swift-argument-parser/Sources/ArgumentParserToolInfo/ToolInfo.swift"
+  : [1754524774, 890875047]

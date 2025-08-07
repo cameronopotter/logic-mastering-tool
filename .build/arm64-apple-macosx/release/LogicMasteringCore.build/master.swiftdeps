@@ -1,0 +1,14 @@
+version: "Apple Swift version 6.1.2 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)"
+options: "fe284c1d7e4531e638b8c3897338246ed970b8462853af6b08220dbc2fa3d40e"
+build_start_time: [1754526061, 85761000]
+build_end_time: [1754526069, 121613000]
+inputs:
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Audio/AudioAnalyzer.swift": [1754524882, 961874910]
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Audio/VolumeAnalyzer.swift": [1754525854, 184321848]
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/DSP/MasteringEngine.swift": [1754524558, 594596720]
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Integration/LogicProController.swift": [1754524913, 738313663]
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Integration/PluginAnalyzer.swift": [1754525620, 532147552]
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Integration/PluginController.swift": [1754524867, 135417951]
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Models/IntelligentMixer.swift": [1754525884, 83773984]
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Models/MasteringSession.swift": [1754524878, 977101228]
+  "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Presets/PresetManager.swift": [1754524925, 357207089]

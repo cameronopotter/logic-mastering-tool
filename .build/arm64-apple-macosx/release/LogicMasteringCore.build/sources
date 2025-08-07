@@ -1,0 +1,9 @@
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Audio/AudioAnalyzer.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Audio/VolumeAnalyzer.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/DSP/MasteringEngine.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Integration/LogicProController.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Integration/PluginAnalyzer.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Integration/PluginController.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Models/IntelligentMixer.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Models/MasteringSession.swift
+/Users/cameronopotter/Documents/Personal/logic-mastering-tool/Sources/LogicMasteringCore/Presets/PresetManager.swift

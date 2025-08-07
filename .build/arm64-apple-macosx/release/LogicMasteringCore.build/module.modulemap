@@ -1,0 +1,4 @@
+module LogicMasteringCore {
+    header "/Users/cameronopotter/Documents/Personal/logic-mastering-tool/.build/arm64-apple-macosx/release/LogicMasteringCore.build/LogicMasteringCore-Swift.h"
+    requires objc
+}
